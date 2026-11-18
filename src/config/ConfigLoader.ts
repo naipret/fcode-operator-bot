@@ -82,7 +82,7 @@ function loadEnvironment(
  * Resolves the SQLite database file path dynamically from the configured directory and club cohort prefix.
  *
  * @param appConfig the validated application configuration
- * @returns normalized path such as data/recruitment-f22.db
+ * @returns normalized path to the SQLite database file
  */
 function resolveDatabasePath(appConfig: AppConfig): string {
   const prefix = appConfig.bot.clubCohortPrefix.toLowerCase();
